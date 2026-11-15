@@ -34,7 +34,7 @@
   <main id="main" class="wrap">
     <article class="card doc">
       <h1>Privacy Policy</h1>
-      <p class="meta">It Ate My Dollar for Android<br>Effective date: October 26, 2026</p>
+      <p class="meta">It Ate My Dollar for Android<br>Effective date: November 15, 2026</p>
 
       <p>It Ate My Dollar (“the game”) is a game for children, made by aectann (“we”, “us”). This policy explains
         what data the game and the services built into it process, why, and what choices you have. It applies to the
@@ -48,8 +48,8 @@
             for a name, email address, phone number, photo or location.</li>
           <li>We run no servers and do not receive personal data from the game. Your progress stays on your
             device.</li>
-          <li>Ads are shown in child-directed mode: never personalized, no remarketing, no advertising ID, and only
-            content suitable for all ages.</li>
+          <li>Ads come only from Google AdMob and are shown in child-directed mode: never personalized, no
+            remarketing, no advertising ID, and only content suitable for all ages (rated G).</li>
           <li>Purchases are optional and handled by Google Play. We never see payment details.</li>
           <li>Questions or requests: <a href="mailto:aectann101@gmail.com">aectann101@gmail.com</a>.</li>
         </ul>
@@ -82,11 +82,11 @@
           which a child could make personal information public: no accounts, no chat, no profiles, no user content
           and no social features.</li>
         <li>The game does not request the advertising ID permission and does not ask for location.</li>
-        <li>Before any ad service starts, the game tells it that the game is directed to children, so ads are
-          limited as described in <a href="#ads">section 3</a>.</li>
-        <li>Only ad networks that take part in Google Play’s
+        <li>Before ads start, the game tells Google AdMob that every ad request is child-directed, with a maximum
+          ad content rating of G, so ads are limited as described in <a href="#ads">section 3</a>.</li>
+        <li>The only ad network in the game is Google AdMob, which takes part in Google Play’s
           <a href="https://support.google.com/googleplay/android-developer/answer/12955712">Families Self-Certified
-          Ads SDK Program</a> are used.</li>
+          Ads SDK Program</a>. The game uses no ad mediation and no other ad networks.</li>
         <li>Purchases are made with the Google account on the device. Parents can require a password or their
           approval for every purchase in the Google Play settings or with Google Family Link.</li>
       </ul>
@@ -101,23 +101,18 @@
         money can be restored at any time in the game under Settings → Purchases → Restore.</p>
 
       <h2 id="ads">3. Advertising</h2>
-      <p>The game is free. It offers optional reward videos, which play only when you choose to watch one for a
-        bonus, and occasionally shows a full-screen ad between runs. Ads between runs are switched off for good by
-        the “No Ads” purchase. Reward videos stay optional.</p>
-      <p>Ads are delivered through <strong>Unity LevelPlay</strong>, an ad mediation service of Unity Technologies
-        (formerly ironSource), from these ad networks:</p>
-      <ul>
-        <li><strong>Unity Ads</strong> (Unity Technologies);</li>
-        <li><strong>Google AdMob</strong> (Google LLC).</li>
-      </ul>
+      <p>The game is free. It offers optional bonus ads, which play only when you choose to watch one for a bonus,
+        and you can skip them (a skipped ad gives no bonus). It also occasionally shows a full-screen ad between
+        runs. Every button that plays an ad is marked “AD”, and an ad between runs is announced by a short notice.
+        Ads between runs are switched off for good by the “No Ads” purchase. Bonus ads stay optional.</p>
+      <p>Ads come only from <strong>Google AdMob</strong> (Google LLC), through the Google Mobile Ads SDK. The game
+        uses no ad mediation and no other ad networks.</p>
 
       <h3>Child-directed mode</h3>
-      <p>Before the ad services start, the game sets the child-directed (COPPA) flag for LevelPlay and every ad
-        network, tells AdMob to treat all ad requests as child-directed and as coming from users under the age of
-        consent with a maximum ad content rating of G, and tells Unity Ads that the game is directed to children, so
-        it serves only contextual ads. The game
-        does not request the Android advertising ID permission (<code>AD_ID</code>) and also asks the ad services
-        not to use device identifiers. As a result:</p>
+      <p>Before AdMob starts, the game tells it to treat every ad request as child-directed, with a maximum ad
+        content rating of G, as Google requires for apps in the Families program. The game does not request the
+        Android advertising ID permission (<code>AD_ID</code>), so the advertising ID is not available to AdMob. As
+        a result:</p>
       <ul>
         <li>ads are <strong>never personalized</strong> (no interest-based advertising) and there is
           <strong>no remarketing</strong>;</li>
@@ -125,24 +120,23 @@
         <li>ads are limited to content rated for general audiences (G).</li>
       </ul>
 
-      <h3>What the ad services may still process</h3>
-      <p>To deliver ads, the ad services may automatically process limited technical data:</p>
+      <h3>What AdMob may still process</h3>
+      <p>To deliver ads, AdMob may automatically process limited technical data:</p>
       <ul>
         <li>your IP address, used to work out your approximate region (country or state) so that the right rules
           apply;</li>
         <li>device and app information: device model, Android version, language, screen size, network type, the
           game’s name and version;</li>
-        <li>non-advertising identifiers that cannot be used to follow you across other companies’ apps: an
-          identifier for this installation of the game and the Android App Set ID, which is shared only between
-          apps from the same developer;</li>
+        <li>a non-advertising identifier that cannot be used to follow you across other companies’ apps: the
+          Android App Set ID, which is shared only between apps from the same developer;</li>
         <li>ad events: whether an ad was loaded, shown, skipped, closed or tapped, and whether a reward was
           earned.</li>
       </ul>
       <p>In child-directed mode this data is used to choose a contextual ad (based on the game being played, not
         on the player), to limit how often the same ad appears, to count ad views for payment, to prevent fraud and
         to comply with the law. It is not used to build a profile of the player or to show personalized ads. Some
-        ads, when tapped, may open an app store page or a website. The ad networks must keep ads suitable for
-        children. If you see an ad that is not, please tell us.</p>
+        ads, when tapped, may open an app store page or a website. AdMob must keep ads suitable for children. If
+        you see an ad that is not, please tell us.</p>
 
       <h3>Consent in the EEA, the UK and Switzerland</h3>
       <p>Where the law requires consent for ads, the game shows Google’s consent form (Google User Messaging
@@ -150,9 +144,7 @@
         non-personalized whatever you choose. Your choice is stored on your device. You can review or change it at
         any time in the game under Settings → Privacy (this row appears in the regions where it applies).</p>
 
-      <p>How these companies handle data:
-        <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Privacy Policy</a>
-        (LevelPlay and Unity Ads),
+      <p>How Google handles this data:
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
         <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps
         that use its services</a> (AdMob and the consent form).</p>
@@ -188,21 +180,9 @@
           </thead>
           <tbody>
             <tr>
-              <th scope="row">Unity LevelPlay</th>
-              <td data-label="Company">Unity Technologies</td>
-              <td data-label="Why">Picks which ad network shows an ad</td>
-              <td data-label="Policy"><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></td>
-            </tr>
-            <tr>
-              <th scope="row">Unity Ads</th>
-              <td data-label="Company">Unity Technologies</td>
-              <td data-label="Why">Child-safe, contextual ads</td>
-              <td data-label="Policy"><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a></td>
-            </tr>
-            <tr>
               <th scope="row">Google AdMob</th>
               <td data-label="Company">Google LLC</td>
-              <td data-label="Why">Child-safe, contextual ads</td>
+              <td data-label="Why">The only ad network: child-directed, contextual ads</td>
               <td data-label="Policy"><a href="https://policies.google.com/privacy">Google</a></td>
             </tr>
             <tr>
